@@ -18,6 +18,7 @@ Three variants, one file each:
 *The screenshots are an illustrative mock-up built from the theme's own colour values (invented data),
 not a capture of a real Home Assistant.*
 
+<!-- ha-marketplace:exclude-start -->
 ## Install from the Marketplace
 
 1. Home Assistant 2026.11 or later: **Settings > Marketplace > Add from link**, paste `https://github.com/Cataclysm/ha-royal-theme` and choose category **Theme**. Or use this My link: [![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Cataclysm&repository=ha-royal-theme&category=theme) ([My link](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Cataclysm&repository=ha-royal-theme&category=theme)). Older versions (HACS): HACS > menu > **Custom repositories** > add the repository, category **Theme**.
@@ -33,6 +34,7 @@ not a capture of a real Home Assistant.*
 ## Install manually
 
 Copy the `.yaml` files from `themes/` into `/config/themes/`, add the `frontend:` lines above, reload themes.
+<!-- ha-marketplace:exclude-end -->
 
 ## Notes
 
