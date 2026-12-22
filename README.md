@@ -20,7 +20,7 @@ not a capture of a real Home Assistant.*
 
 ## Install from the Marketplace
 
-1. Marketplace → ⋮ → **Custom repositories** → add this repository, category **Theme**.
+1. Home Assistant 2026.11 or later: **Settings > Marketplace > Add from link**, paste `https://github.com/Cataclysm/ha-royal-theme` and choose category **Theme**. Or use this My link: [![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Cataclysm&repository=ha-royal-theme&category=theme) ([My link](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Cataclysm&repository=ha-royal-theme&category=theme)). Older versions (HACS): HACS > menu > **Custom repositories** > add the repository, category **Theme**.
 2. Install **Royal**.
 3. Make sure `configuration.yaml` loads themes (once):
    ```yaml
