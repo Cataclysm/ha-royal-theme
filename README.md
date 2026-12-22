@@ -18,9 +18,9 @@ Three variants, one file each:
 *The screenshots are an illustrative mock-up built from the theme's own colour values (invented data),
 not a capture of a real Home Assistant.*
 
-## Install with HACS
+## Install from the Marketplace
 
-1. HACS → ⋮ → **Custom repositories** → add this repository, category **Theme**.
+1. Marketplace → ⋮ → **Custom repositories** → add this repository, category **Theme**.
 2. Install **Royal**.
 3. Make sure `configuration.yaml` loads themes (once):
    ```yaml
