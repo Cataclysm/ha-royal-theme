@@ -1,0 +1,82 @@
+# "Royal Glass" - Royal with glass cards: every card is the card colour at 50 % over a 6 px blur of the
+# background. Dialogs and menus stay solid.
+# Only a dark mode is defined, so Home Assistant always uses dark mode with this theme, on every device,
+# whatever the device's light/dark setting is. That also switches HA's newer controls to their dark tokens.
+# Checked against HA frontend 20261125.5 (core 2026.12).
+Royal Glass:
+  modes:
+    dark:
+      # --- core -----------------------------------------------------------------------------------------
+      primary-color: "#e6b84a"
+      light-primary-color: "#f3d98a"
+      dark-primary-color: "#c99a2e"
+      accent-color: "#e6b84a"                 # badges, toggles, sliders
+      primary-background-color: "#0c0a11"
+      secondary-background-color: "#14101b"
+      primary-text-color: "#efe8f7"
+      secondary-text-color: "#9d92b0"
+      text-primary-color: "#0c0a11"           # text on gold
+      disabled-text-color: "#5d5470"
+      divider-color: "#2a2236"
+      mdc-theme-primary: "#e6b84a"
+      mdc-theme-surface: "#17131f"
+
+      # HA's newer controls (switches, buttons, selections) use this scale. HA would derive it from
+      # primary-color itself; it is spelled out because HA's derivation turns the darkest golds red-brown
+      # (clipping), these keep the hue (tools/theme-palette.mjs computes them).
+      ha-color-primary-05: "#030200"
+      ha-color-primary-10: "#140c00"
+      ha-color-primary-20: "#423000"
+      ha-color-primary-30: "#775900"
+      ha-color-primary-40: "#b18600"
+      ha-color-primary-50: "#e6b84a"
+      ha-color-primary-60: "#eec871"
+      ha-color-primary-70: "#f7d793"
+      ha-color-primary-80: "#ffe7b3"
+      ha-color-primary-90: "#fff7e6"
+      ha-color-primary-95: "#ffffff"
+
+      # --- status colours --------------------------------------------------------------------------------
+      error-color: "#ff6b6b"
+      warning-color: "#ffb74d"
+      success-color: "#66bb6a"
+
+      # --- view background: "Aurora" - soft purple, magenta and gold light over black ------------------
+      # (not `fixed`: that repaints the whole screen on every update and flickers)
+      lovelace-background: >-
+        radial-gradient(60% 45% at 8% 0%, rgba(138, 92, 255, 0.38), transparent 70%),
+        radial-gradient(45% 40% at 70% 8%, rgba(190, 70, 200, 0.2), transparent 70%),
+        radial-gradient(55% 35% at 100% 30%, rgba(230, 184, 74, 0.16), transparent 70%),
+        radial-gradient(70% 50% at 30% 100%, rgba(80, 40, 160, 0.3), transparent 70%),
+        #0c0a11
+
+      # --- cards ----------------------------------------------------------------------------------------
+      card-background-color: "#1d1828"
+      ha-card-background: "rgba(29, 24, 40, 0.5)"       # #1d1828 at 50 %: glass
+      ha-card-backdrop-filter: "blur(6px)"
+      ha-card-border-color: "#3a2f4b"
+      ha-card-border-width: 1px
+      ha-card-border-radius: 8px
+      ha-card-box-shadow: "0 6px 22px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05)"
+      ha-card-header-color: "#efe8f7"
+
+      # --- header + tabs --------------------------------------------------------------------------------
+      app-header-background-color: "#0c0a11"
+      app-header-text-color: "#efe8f7"
+      app-header-selection-bar-color: "#e6b84a"
+      app-header-border-bottom: "1px solid #241d30"
+
+      # --- sidebar (the selected item's text uses the icon colour) --------------------------------------
+      sidebar-background-color: "#0f0c15"
+      sidebar-text-color: "#cfc6dd"
+      sidebar-icon-color: "#9d92b0"
+      sidebar-selected-icon-color: "#e6b84a"
+      sidebar-menu-button-text-color: "#efe8f7"
+
+      # --- controls and icons ---------------------------------------------------------------------------
+      input-fill-color: "#1d1727"
+      state-icon-color: "#9d92b0"
+      state-active-color: "#e6b84a"           # active icons of domains without their own colour (lights stay amber)
+      # --- dialogs ----------------------------------------------------------
+      ha-dialog-surface-background: "#17131f"
+      ha-dialog-scrim-backdrop-filter: "blur(6px) brightness(68%)"
