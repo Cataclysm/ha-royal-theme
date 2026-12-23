@@ -1,6 +1,6 @@
-# "Royal" - black, gold highlights, purple activity (solid cards).
-# Only a dark mode is defined, so Home Assistant always uses dark mode with this theme, on every device,
-# whatever the device's light/dark setting is. That also switches HA's newer controls to their dark tokens.
+# "Royal" - gold highlights, purple activity, solid cards.
+# Dark and light mode. Home Assistant follows the device's setting ("Auto") unless you choose Dark or Light
+# in your profile (Settings > profile > Theme).
 # Checked against HA frontend 20261125.5 (core 2026.12).
 Royal:
   modes:
@@ -50,9 +50,9 @@ Royal:
         #0c0a11
 
       # --- cards ----------------------------------------------------------------------------------------
-      card-background-color: "#1d1828"
-      ha-card-background: "#1d1828"
-      ha-card-border-color: "#3a2f4b"
+      card-background-color: "#241e31"
+      ha-card-background: "#241e31"
+      ha-card-border-color: "#433757"
       ha-card-border-width: 1px
       ha-card-border-radius: 8px
       ha-card-box-shadow: "0 6px 22px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05)"
@@ -78,3 +78,112 @@ Royal:
       # --- dialogs ----------------------------------------------------------
       ha-dialog-surface-background: "#17131f"
       ha-dialog-scrim-backdrop-filter: "blur(6px) brightness(68%)"
+    light:
+      # --- core -----------------------------------------------------------------------------------------
+      primary-color: "#956d0c"
+      light-primary-color: "#d9b25a"
+      dark-primary-color: "#6f5006"
+      accent-color: "#956d0c"                 # badges, toggles, sliders
+      primary-background-color: "#f4f1f9"
+      secondary-background-color: "#eae5f3"
+      primary-text-color: "#1f1830"
+      secondary-text-color: "#675c7d"
+      text-primary-color: "#ffffff"           # text on gold
+      disabled-text-color: "#a89fba"
+      divider-color: "#ddd6e8"
+      mdc-theme-primary: "#956d0c"
+      mdc-theme-surface: "#ffffff"
+
+      # HA's newer controls (switches, buttons, selections) use this scale. HA would derive it from
+      # primary-color itself; it is spelled out because HA's derivation turns the darkest golds red-brown
+      # (clipping), these keep the hue (tools/theme-palette.mjs computes them).
+      ha-color-primary-05: "#020100"
+      ha-color-primary-10: "#0d0700"
+      ha-color-primary-20: "#332300"
+      ha-color-primary-30: "#5f4300"
+      ha-color-primary-40: "#8d6703"
+      ha-color-primary-50: "#b88f3b"
+      ha-color-primary-60: "#caa764"
+      ha-color-primary-70: "#dcbf8a"
+      ha-color-primary-80: "#efd8af"
+      ha-color-primary-90: "#fff1d9"
+      ha-color-primary-95: "#ffffff"
+
+      # --- status colours --------------------------------------------------------------------------------
+      error-color: "#c62828"
+      warning-color: "#a85500"
+      success-color: "#2e7d32"
+
+      # --- view background: "Aurora" - soft purple, magenta and gold light over a pale lavender ---------------
+      # (not `fixed`: that repaints the whole screen on every update and flickers)
+      lovelace-background: >-
+        radial-gradient(60% 45% at 8% 0%, rgba(138, 92, 255, 0.28), transparent 70%),
+        radial-gradient(45% 40% at 70% 8%, rgba(190, 70, 200, 0.16), transparent 70%),
+        radial-gradient(55% 35% at 100% 30%, rgba(230, 184, 74, 0.26), transparent 70%),
+        radial-gradient(70% 50% at 30% 100%, rgba(110, 70, 200, 0.2), transparent 70%),
+        #f4f1f9
+
+      # --- cards ----------------------------------------------------------------------------------------
+      card-background-color: "#ffffff"
+      ha-card-background: "#ffffff"
+      ha-card-border-color: "#d9d0e8"
+      ha-card-border-width: 1px
+      ha-card-border-radius: 8px
+      ha-card-box-shadow: "0 4px 16px rgba(60, 40, 110, 0.12)"
+      ha-card-header-color: "#1f1830"
+
+      # --- header + tabs --------------------------------------------------------------------------------
+      app-header-background-color: "#f9f7fc"
+      app-header-text-color: "#1f1830"
+      app-header-selection-bar-color: "#956d0c"
+      app-header-border-bottom: "1px solid #ddd6e8"
+
+      # --- sidebar (the selected item's text uses the icon colour) --------------------------------------
+      sidebar-background-color: "#f9f7fc"
+      sidebar-text-color: "#3b3153"
+      sidebar-icon-color: "#675c7d"
+      sidebar-selected-icon-color: "#956d0c"
+      sidebar-menu-button-text-color: "#1f1830"
+
+      # --- controls and icons ---------------------------------------------------------------------------
+      input-fill-color: "#f0ecf7"
+      state-icon-color: "#675c7d"
+      state-active-color: "#956d0c"           # active icons of domains without their own colour (lights stay amber)
+      # --- dialogs ----------------------------------------------------------
+      ha-dialog-surface-background: "#ffffff"
+      ha-dialog-scrim-backdrop-filter: "blur(6px) brightness(85%)"
+
+      # --- cards of the Cataclysm components (dash-popup, waste-calendar-card, bambu-print-cards, ...) ---
+      # Their built-in highlight colours are made for dark surfaces. Without those components these do nothing.
+      dash-hl: "#956d0c"
+      dash-on: "#956d0c"
+      dash-info: "#6b3fd4"
+      dash-info-bg: "rgba(107, 63, 212, 0.12)"
+      dash-bar: "linear-gradient(90deg, #6b3fd4, #956d0c)"
+      dash-pop-bg: "#f4f1f9"
+      dash-stack-shadow: "0 4px 16px rgba(60, 40, 110, 0.12)"
+      dash-heading-background: >-
+        linear-gradient(90deg, rgba(80, 48, 168, 0.12), rgba(190, 70, 200, 0.04) 45%, transparent 80%),
+        rgba(255, 255, 255, 0.6)
+      dash-heading-shadow: "0 3px 10px rgba(60, 40, 110, 0.12)"
+      waste-calendar-light: "var(--primary-text-color)"
+      climate-rooms-heat-color: "#c2410c"
+      status-chips-clock-color: "#956d0c"
+      status-chips-info-color: "#6b3fd4"
+      status-chips-info-background: "rgba(107, 63, 212, 0.12)"
+      bambu-cards-light: "var(--primary-text-color)"
+      bambu-cards-accent: "#6b3fd4"
+      bambu-cards-accent-background: "rgba(107, 63, 212, 0.12)"
+      bambu-cards-accent-text: "#ffffff"
+      # views of a dashboard with its own dark background (dashboard setting `background: var(--dash-background, ...)`)
+      dash-background: >-
+        radial-gradient(60% 45% at 8% 0%, rgba(138, 92, 255, 0.28), transparent 70%),
+        radial-gradient(45% 40% at 70% 8%, rgba(190, 70, 200, 0.16), transparent 70%),
+        radial-gradient(55% 35% at 100% 30%, rgba(230, 184, 74, 0.26), transparent 70%),
+        radial-gradient(70% 50% at 30% 100%, rgba(110, 70, 200, 0.2), transparent 70%),
+        #f4f1f9
+      dash-ink: "43, 29, 85"                  # the colour of faint fills and lines, as r, g, b
+      dash-lift: "#2b1d55"                    # mixed into a card colour to set a tile off
+      dash-lamp: "#9a6a00"
+      dash-heat: "#c2410c"
+      dash-alert: "#c62828"
