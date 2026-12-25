@@ -54,6 +54,16 @@ Copy the `.yaml` files from `themes/` into `/config/themes/`, add the `frontend:
 - To recolour: change `primary-color`, `accent-color`, the `ha-color-primary-*` scale and the gradient in
   `lovelace-background`.
 
+## Development
+
+```sh
+npm install
+npm test
+```
+
+`tests/test-themes.mjs` checks what both themes promise: a dark and a light mode with the same variables, readable text and status
+colours on a card, red, orange, green and gold for their meanings, the same corners, a background that is not fixed.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE).

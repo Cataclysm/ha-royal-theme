@@ -1,0 +1,11 @@
+{
+  "name": "ha-royal-theme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/test-themes.mjs"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
